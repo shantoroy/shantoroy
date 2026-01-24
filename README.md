@@ -1,7 +1,16 @@
 
 Hi 👋🏻,
 
-I have been working as a **Site Reliability Engineer** at Charles Schwab, DFW, TX, since June 2024. Earlier, I worked as a **Graduate Teaching/Research Assistant** and completed my **MS** and **Ph.D.** at the Department of Computer Science, University of Houston (August 2019 - May 2024). During my Ph.D., I researched **Cyber Deception** under the supervision of **Dr. Omprakash Gnawali** in the **Networked Systems Laboratory** and **Dr. Aron Laszka** in the **Resilient Network and Systems Lab**. Before coming to the USA for higher studies, I worked as a **Lecturer** at the Department of Computer Science, Green University of Bangladesh (May 2016 - July 2019), followed by my **MS** and **B.Sc.** in IT at the Institute of Information Technology, Jahangirnagar University, Bangladesh.
+I am currently working as an AI Platform Security Engineer at Charles Schwab, focusing on securing enterprise AI platforms, tool integrations, and AI-enabled systems. My work spans AI guardrails, platform security, observability, policy enforcement, and incident response for AI workloads, combining security engineering with production-scale platform operations.
+
+Previously, I worked as a Site Reliability Engineer at Charles Schwab, where I built strong experience in cloud infrastructure, automation, observability, incident management, and vulnerability compliance. This SRE background allows me to approach AI security with a production-first and reliability-driven mindset.
+
+Before joining the industry, I completed my MS and Ph.D. in Computer Science at the University of Houston (August 2019 – May 2024), where I served as a Graduate Teaching and Research Assistant. During my Ph.D., I conducted research in cybersecurity with a focus on cyber deception, adversarial reconnaissance, privacy, and IoT security, working with Dr. Omprakash Gnawali in the Networked Systems Laboratory and Dr. Aron Laszka in the Resilient Network and Systems Lab.
+
+Earlier in my career, I worked as a Lecturer in the Department of Computer Science at Green University of Bangladesh (May 2016 – July 2019). I completed my MS and B.Sc. in Information Technology at the Institute of Information Technology, Jahangirnagar University, Bangladesh.
+
+I am particularly interested in AI platform security, adversarial ML, secure AI system design, and bridging academic security research with real-world, enterprise-scale systems.
+
 
 ## Find me
 
