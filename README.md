@@ -16,7 +16,7 @@ I am particularly interested in AI platform security, adversarial ML, secure AI 
 
 - Web: [shantoroy.me][2]
 - Tech Blog: [shantoroy.com][3]
-- Travel Blog: [digitalnomadgoals.com](https://digitalnomadgoals.xyz/)
+- Travel Blog: [digitalnomadgoals.xyz](https://digitalnomadgoals.xyz/)
 - LinkedIn: [shanto-roy][4]
 - Scholar Profile: [Google Scholar](https://scholar.google.com/citations?user=OMGYMbwAAAAJ&hl=en)
 - Credly: [shantoroy](https://www.credly.com/users/shantoroy)
