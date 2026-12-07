@@ -4,7 +4,7 @@
 
 ### AI Platform Security Engineer · PhD in Cybersecurity
 
-I help organizations adopt **LLMs, agents and MCP** safely — designing guardrails, monitoring and governance for enterprise AI platforms.
+I help organizations adopt **LLMs, agents and MCP** safely <br> — designing guardrails, monitoring and governance for enterprise AI platforms.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shantoroy.com-0b1020?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shantoroy.com)
 [![Blog](https://img.shields.io/badge/Blog-Tech%20Articles-6c63ff?style=for-the-badge&logo=jekyll&logoColor=white)](https://shantoroy.com/blog/)
