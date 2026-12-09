@@ -10,7 +10,7 @@ I help organizations adopt **LLMs, agents and MCP** safely <br> — designing gu
 [![Blog](https://img.shields.io/badge/Blog-Tech%20Articles-6c63ff?style=for-the-badge&logo=jekyll&logoColor=white)](https://shantoroy.com/blog/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shanto--roy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanto-roy/)
 [![Google Scholar](https://img.shields.io/badge/Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=OMGYMbwAAAAJ&hl=en)
-[![Email](https://img.shields.io/badge/Email-shantoroy%40ieee.org-555?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:shantoroy@ieee.org)
+[![Email](https://img.shields.io/badge/Email-sroy.iitju%40gmail.com-555?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:sroy.iitju@gmail.com)
 
 </div>
 
